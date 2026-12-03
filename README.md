@@ -30,7 +30,6 @@ A structured educational repository covering JDBC fundamentals, Java–MySQL dat
 
 <img src="https://img.shields.io/badge/Interview-Preparation-important?style=for-the-badge">
 
-<img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge">
 
 </p>
 
@@ -563,12 +562,7 @@ Your support is greatly appreciated and motivates continued development of high-
 ---
 
 # License
-
-This repository is licensed under the **MIT License**.
-
-You are free to use, modify, and distribute the educational content in accordance with the terms of the license.
-
-For more information, refer to the **LICENSE** file included in this repository.
+No license has been provided for this repository. All rights are reserved by default. Please contact the repository owner for permission before reusing or distributing its original content.
 
 ---
 
